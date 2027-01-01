@@ -12,7 +12,7 @@
 
 ## Инструменты
 
-SQL · Python (pandas, SciPy, Matplotlib, seaborn) · Metabase · Jupyter / Colab · Git
+SQL · Python (pandas, SciPy, Matplotlib, seaborn) · Metabase · Tableau · Jupyter / Colab · Git
 
 ## Проекты
 
@@ -21,6 +21,7 @@ SQL · Python (pandas, SciPy, Matplotlib, seaborn) · Metabase · Jupyter / Cola
 | [A/B-тест: шкала бесплатной доставки](https://github.com/LilDatsenko/ab-test-case) | От сырых логов до решения о запуске на синтетических данных: проверка сплита, выбросы, CUPED, защитные метрики | Личный проект |
 | [Отток клиентов на SQL](https://github.com/LilDatsenko/churn-sql-case) | Определение оттока, когорты, факторы ухода и список клиентов для звонка на вымышленных данных: окна, `GROUPING SETS`, стратификация | Личный проект |
 | [Почему реклама не окупается](https://github.com/LilDatsenko/ad-payback-case) | CAC, LTV и ROI по каналам, удержание плательщиков и решение по бюджету на открытых учебных данных | Учебный проект Яндекс Практикума, переработан |
+| [TED: 20 лет выступлений в данных](https://public.tableau.com/app/profile/liliya.datsenko/viz/3_10_20241/Story2) | Интерактивная история в Tableau: страны, темы, авторы и связь длительности с просмотрами | Учебный проект Яндекс Практикума |
 | «5 звёзд»: сервис подбора отелей (закрытый репозиторий) | Хакатон Ostrovok 2026, командный проект. Подбирает отели семьям и показывает источник каждого факта | Аналитик: разметка эталонного набора по внешним источникам |
 
 ## Обучение
