@@ -32,3 +32,7 @@ SQL · Python (pandas, SciPy, Matplotlib, seaborn) · Metabase · Jupyter / Cola
 - **GoPractice:** тест для оценки навыков в управлении продуктом, 2026
 
 [Все сертификаты](https://disk.yandex.ru/d/wzFgoozUmzDDGQ)
+
+## Контакты
+
+Telegram: [@LiliyaDatsenko](https://t.me/LiliyaDatsenko)
